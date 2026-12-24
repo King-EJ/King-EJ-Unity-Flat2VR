@@ -4,7 +4,7 @@ Injector works with:
 
 [Sunset Hills](https://store.steampowered.com/app/1791590/Sunset_Hills/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36785342/kingej.unityflat2vr.cfg.zip)
 
-* [Spilled](https://store.steampowered.com/app/2240080/Spilled/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [✔️] NO [] [Profile](https://github.com/user-attachments/files/36787468/kingej.unityflat2vr.cfg.zip)
+* [Spilled](https://store.steampowered.com/app/2240080/Spilled/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [✔️] NO [] [Profile](https://github.com/user-attachments/files/36787468/kingej.unityflat2vr.cfg.zip) Notes: very pixel 
 
 * [Silly Polly Beast] and it worked, but there were issues with like the sky and water, Vigembus worked but it was only 3rd person, not 1st person. Maybe there is no 1st person camera. 
 * [Slayers] X and it didn't work, very weird since Uni2VR worked. Vigembus was dinging it worked, but it was 2D. I'm not sure I understand what happened on this one. 
