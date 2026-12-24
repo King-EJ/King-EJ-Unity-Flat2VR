@@ -2,7 +2,7 @@ Injector works with: (Profiles are the config files BepInEx\config )
 
 [Spirit of the Island](https://store.steampowered.com/app/1592110/Spirit_of_the_Island/) Injects Easy: YES [✔️] NO [] ViGEmBus Yes [✔️] NO [] -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36783824/kingej.unityflat2vr.cfg.zip)
 
-[Sunset Hills](https://store.steampowered.com/app/1791590/Sunset_Hills/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36785342/kingej.unityflat2vr.cfg.zip)
+[Sunset Hills](https://store.steampowered.com/app/1791590/Sunset_Hills/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36785342/kingej.unityflat2vr.cfg.zip) Notes: Open\close VR setting to see view correct
 
 [Spilled](https://store.steampowered.com/app/2240080/Spilled/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [✔️] NO [] [Profile](https://github.com/user-attachments/files/36787468/kingej.unityflat2vr.cfg.zip) Notes: very pixel 
 
