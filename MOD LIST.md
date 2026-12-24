@@ -4,3 +4,7 @@ Injector works with:
 
 [Sunset Hills](https://store.steampowered.com/app/1791590/Sunset_Hills/) Injects Easy: YES [✔️] NO [] [Profile] ViGEmBus YES [✔️] NO [] [Profile](https://github.com/user-attachments/files/36785342/kingej.unityflat2vr.cfg.zip)
 
+* [Spilled], it didn't work on that one, just a black screen. 
+* [Silly Polly Beast] and it worked, but there were issues with like the sky and water, Vigembus worked but it was only 3rd person, not 1st person. Maybe there is no 1st person camera. 
+* [Slayers] X and it didn't work, very weird since Uni2VR worked. Vigembus was dinging it worked, but it was 2D. I'm not sure I understand what happened on this one. 
+* [House Party], the characters looked scary, their eyes were bugging out and I couldn't get the dialogue to show up. Vigembus worked.
