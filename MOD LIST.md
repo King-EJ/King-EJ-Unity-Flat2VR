@@ -1,11 +1,12 @@
-Injector works with:
+Injector works with: (Profiles are the config files BepInEx\config )
 
 [Spirit of the Island](https://store.steampowered.com/app/1592110/Spirit_of_the_Island/) Injects Easy: YES [✔️] NO [] ViGEmBus Yes [✔️] NO [] -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36783824/kingej.unityflat2vr.cfg.zip)
 
 [Sunset Hills](https://store.steampowered.com/app/1791590/Sunset_Hills/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36785342/kingej.unityflat2vr.cfg.zip)
 
-* [Spilled](https://store.steampowered.com/app/2240080/Spilled/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [✔️] NO [] [Profile](https://github.com/user-attachments/files/36787468/kingej.unityflat2vr.cfg.zip) Notes: very pixel 
+[Spilled](https://store.steampowered.com/app/2240080/Spilled/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [✔️] NO [] [Profile](https://github.com/user-attachments/files/36787468/kingej.unityflat2vr.cfg.zip) Notes: very pixel 
 
-* [Silly Polly Beast] and it worked, but there were issues with like the sky and water, Vigembus worked but it was only 3rd person, not 1st person. Maybe there is no 1st person camera. 
+[Silly Polly Beast](https://store.steampowered.com/app/1598780/Silly_Polly_Beast/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [] NO [✔️] [kingej.unityflat2vr.cfg.zip](https://github.com/user-attachments/files/36788390/kingej.unityflat2vr.cfg.zip)
+
 * [Slayers] X and it didn't work, very weird since Uni2VR worked. Vigembus was dinging it worked, but it was 2D. I'm not sure I understand what happened on this one. 
 * [House Party], the characters looked scary, their eyes were bugging out and I couldn't get the dialogue to show up. Vigembus worked.
