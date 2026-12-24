@@ -14,5 +14,7 @@ Injector works with: (Profiles are the config files BepInEx\config )
 
 [Sea of Stars: Sunset Edition](https://store.steampowered.com/app/1244090/Sea_of_Stars_Sunset_Edition/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36823607/kingej.unityflat2vr.cfg.zip)
 
+[Above Snakes](https://store.steampowered.com/app/1589120/Above_Snakes/) Injects Easy: YES [✔️] NO [] ViGEmBus YES [✔️] NO [] ADD -force-d3d11 YES [] NO [✔️] [Profile](https://github.com/user-attachments/files/36824820/kingej.unityflat2vr.cfg.zip) Note: test profile,click outside HUD to go into 3D world if it block your view
+
 
 * [House Party], the characters looked scary, their eyes were bugging out and I couldn't get the dialogue to show up. Vigembus worked.
